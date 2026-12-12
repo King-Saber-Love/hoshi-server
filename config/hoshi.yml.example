@@ -1,0 +1,14 @@
+# hoshi-server example config. Copy to hoshi.yml and edit.
+# Do not commit real passwords.
+
+admin:
+  username: admin
+  password: admin
+
+server:
+  host: 127.0.0.1
+  port: 8787
+  database: data/hoshi.db
+
+token:
+  ttl_days: 7
